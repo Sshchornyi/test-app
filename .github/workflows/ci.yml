@@ -1,0 +1,8 @@
+name: QA 6963 CI
+on:
+  workflow_dispatch:
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo hello from qa-6963
